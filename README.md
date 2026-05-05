@@ -172,23 +172,3 @@ The attention mechanism learns to upweight **leadership roles** at high-growth c
 
 ---
 
-## Paper
-
-The full paper is available in [`report.tex`](report.tex) (NeurIPS 2026 format).
-
-**Abstract excerpt:**
-> We propose TAHM, a sequential deep learning architecture that captures the temporal nuances of founder career paths using a Bidirectional LSTM with Self-Attention. TAHM achieves a Precision@Top5% of **0.142** vs. **0.091** for LightGBM, demonstrating the value of sequential modeling in VC success prediction.
-
----
-
-## References
-
-- [VCBench](https://arxiv.org/abs/2509.14448) — Chen et al., 2025
-- [YCBench](https://arxiv.org/abs/2604.02378) — Benhenda, 2026
-- [Look-Ahead-Bench](https://arxiv.org/abs/2601.13770) — Benhenda, 2026
-
----
-
-## License
-
-This project is submitted as a term paper and is intended for academic use.
