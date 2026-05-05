@@ -42,7 +42,6 @@ Career Sequence [role_1, role_2, ..., role_T]
 
 ---
 
-## 📤 Fichiers à déposer sur GitHub
 
 Ces fichiers constituent la soumission officielle :
 
