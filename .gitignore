@@ -1,0 +1,42 @@
+# Data directory (contains confidential datasets and predictions)
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+report.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model checkpoints (can be large)
+*.pt
+*.pth
+*.ckpt
